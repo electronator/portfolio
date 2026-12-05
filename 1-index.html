@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>electronator — مواقع عربي وإنجليزي للشركات الصغيرة</title>
+<meta name="description" content="تصميم مواقع عربي وإنجليزي للشركات الصغيرة في مصر: صفحة واحدة أو موقع كامل أو متجر وحجز. نموذجين تصميم للعرض. Bilingual Arabic and English websites for small businesses.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="electronator — bilingual websites for small businesses">
+<meta property="og:description" content="Arabic and English websites, built by one person, delivered in days. Two design samples.">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="canonical" href="https://electronator.github.io/portfolio/">
+<meta property="og:url" content="https://electronator.github.io/portfolio/">
+<meta property="og:image" content="https://electronator.github.io/portfolio/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="electronator — مواقع عربي وإنجليزي للشركات الصغيرة">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="electronator — bilingual websites for small businesses">
+<meta name="twitter:description" content="Arabic and English websites, built by one person, delivered in days. Two design samples.">
+<meta name="twitter:image" content="https://electronator.github.io/portfolio/og.png">
+<meta name="robots" content="index,follow">
+<style>
+  :root{
+    --ink:#191512; --ink2:#3b342d; --muted:#6f6459; --line:#e2d9c9;
+    --paper:#faf6ee; --card:#fffdf8; --copper:#a85a2a; --copper-d:#8c471d;
+    --gold:#c69a3f; --dark:#191512;
+    --r:14px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Segoe UI",Tahoma,system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;line-height:1.65;font-size:17px}
+  html[data-lang="en"] body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+  .ar,.en{}
+  html[data-lang="ar"] .en{display:none}
+  html[data-lang="en"] .ar{display:none}
+  img,svg{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{margin:0;line-height:1.2;letter-spacing:-.01em}
+  p{margin:0}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+  .banner{background:var(--dark);color:#f2e9d8;font-size:13px;text-align:center;padding:9px 16px;letter-spacing:.01em}
+  .banner b{color:#f0c979;font-weight:700}
+
+  header.site{position:sticky;top:0;z-index:40;background:rgba(250,246,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em;font-size:19px;text-decoration:none}
+  .brand .mark{width:30px;height:30px;border-radius:9px;background:var(--dark);color:#f0c979;display:grid;place-items:center;font-size:15px;font-weight:800}
+  .nav nav{margin-inline-start:auto;display:flex;gap:20px;align-items:center;font-size:14.5px}
+  .nav nav a{text-decoration:none;color:var(--ink2);padding:4px 0;border-bottom:1px solid transparent}
+  .nav nav a:hover{border-color:var(--gold)}
+  .lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;color:var(--ink2);min-width:52px}
+  .lang:hover{border-color:var(--gold);color:var(--ink)}
+  @media (max-width:820px){.nav nav{display:none}}
+
+  .hero{padding:72px 0 40px}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--copper);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+  .kicker::before{content:"";width:26px;height:1px;background:var(--copper);display:inline-block}
+  h1{font-size:clamp(32px,5.2vw,58px);font-weight:800;margin:18px 0 0;max-width:17ch}
+  h1 em{font-style:normal;color:var(--copper)}
+  .sub{margin-top:20px;font-size:clamp(16px,2vw,19px);color:var(--ink2);max-width:52ch}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:10px;text-decoration:none;font-weight:700;font-size:15.5px;border:1px solid transparent;transition:.18s}
+  .btn.primary{background:var(--copper);color:#fff}
+  .btn.primary:hover{background:var(--copper-d)}
+  .btn.ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+  .btn.ghost:hover{border-color:var(--gold)}
+  .facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:44px;padding-top:24px;border-top:1px solid var(--line)}
+  .fact b{display:block;font-size:22px;font-weight:800;letter-spacing:-.01em}
+  .fact span{font-size:13.5px;color:var(--muted)}
+
+  section{padding:64px 0}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:34px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(24px,3.2vw,34px);font-weight:800}
+  .sec-head p{color:var(--muted);font-size:15px;max-width:46ch;margin-top:8px}
+
+  .cases{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  @media (max-width:860px){.cases{grid-template-columns:1fr}}
+  .case{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px;transition:.2s}
+  .case:hover{border-color:#cfc0a4;transform:translateY(-2px)}
+  .case .top{display:flex;align-items:center;gap:12px}
+  .case .num{width:34px;height:34px;border-radius:9px;background:#f1e7d4;color:var(--copper-d);display:grid;place-items:center;font-weight:800;font-size:14px;flex:none}
+  .case h3{font-size:19px;font-weight:800}
+  .case .tagline{color:var(--muted);font-size:14px}
+  .case p.desc{font-size:15px;color:var(--ink2)}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+  .chip{font-size:12.5px;padding:4px 10px;border-radius:999px;background:#f4ecdc;color:#5c5142;border:1px solid #e8ddc8}
+  .case .foot{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px dashed var(--line);font-size:13.5px}
+  .case .foot a{color:var(--copper);font-weight:700;text-decoration:none}
+  .case .foot a:hover{text-decoration:underline}
+  .state{color:var(--muted)}
+  .state b{color:var(--ink2)}
+
+  .checks{background:var(--dark);color:#efe6d6}
+  .checks h2{color:#fff}
+  .checks .sec-head p{color:#bdb0a0}
+  .grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media (max-width:860px){.grid6{grid-template-columns:1fr}}
+  .chk{display:flex;gap:12px;align-items:flex-start}
+  .chk .tick{width:22px;height:22px;border-radius:50%;background:#2a241e;color:#f0c979;display:grid;place-items:center;font-size:12px;flex:none;margin-top:3px}
+  .chk b{display:block;font-size:15.5px;color:#fff;font-weight:700}
+  .chk span{font-size:14px;color:#b6a999}
+
+  .packs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+  @media (max-width:860px){.packs{grid-template-columns:1fr}}
+  .pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+  .pack.best{border-color:var(--gold);box-shadow:0 14px 34px -22px rgba(168,90,42,.55);position:relative}
+  .pack .badge{position:absolute;top:-11px;inset-inline-start:22px;background:var(--gold);color:#241d12;font-size:11.5px;font-weight:800;padding:4px 10px;border-radius:999px;letter-spacing:.03em}
+  .pack h3{font-size:17px;font-weight:800}
+  .pack .price{font-size:34px;font-weight:800;letter-spacing:-.02em;margin-top:10px}
+  .pack .price small{font-size:14px;font-weight:600;color:var(--muted)}
+  .pack .meta{font-size:13.5px;color:var(--muted);margin-top:2px}
+  .pack ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:9px;font-size:14.5px;color:var(--ink2)}
+  .pack li{display:flex;gap:9px}
+  .pack li::before{content:"·";color:var(--copper);font-weight:800}
+  .pack .btn{margin-top:auto;justify-content:center;margin-top:22px}
+  .note{font-size:13px;color:var(--muted);margin-top:18px}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  @media (max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+  .step{border-top:2px solid var(--line);padding-top:16px}
+  .step b{display:block;font-size:13px;color:var(--copper);letter-spacing:.08em}
+  .step h3{font-size:16.5px;font-weight:800;margin-top:8px}
+  .step p{font-size:14px;color:var(--muted);margin-top:6px}
+
+  .apps{background:#fffdf8;border:1px solid var(--line);border-radius:var(--r);padding:30px;display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:center}
+  @media (max-width:860px){.apps{grid-template-columns:1fr}}
+  .apps h2{font-size:clamp(22px,3vw,30px);font-weight:800}
+  .apps p{color:var(--ink2);font-size:15px;margin-top:12px}
+  .apps ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:14.5px;color:var(--ink2)}
+  .apps li{display:flex;gap:10px}
+  .apps li::before{content:"›";color:var(--copper);font-weight:800}
+
+  details{border-bottom:1px solid var(--line);padding:16px 0}
+  details summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";color:var(--copper);font-weight:800;font-size:20px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--ink2);font-size:15px;margin-top:10px;max-width:70ch}
+
+  .contact{background:var(--dark);color:#f4ecdd;border-radius:20px;padding:44px;text-align:center;margin:0 0 64px}
+  .contact h2{font-size:clamp(24px,3.4vw,36px);font-weight:800;color:#fff}
+  .contact p{color:#c3b6a5;margin-top:12px;font-size:15.5px}
+  .contact .cta{justify-content:center}
+  .contact .btn.ghost{background:transparent;border-color:#4a4038;color:#f4ecdd}
+  .contact .btn.ghost:hover{border-color:var(--gold)}
+  .contact .mail{margin-top:18px;font-size:14px;color:#a89a89}
+  .contact .mail a{color:#e8d9bf}
+
+  footer.site{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13.5px;color:var(--muted)}
+  .foot-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+  .foot-row a{text-decoration:none;color:var(--ink2)}
+  .foot-row a:hover{text-decoration:underline}
+
+  @media (max-width:600px){
+    .hero{padding:48px 0 30px}
+    section{padding:48px 0}
+    .facts{gap:18px 26px}
+    .contact{padding:30px 22px;border-radius:16px}
+  }
+</style>
+</head>
+<body>
+
+<div class="banner">
+  <span class="ar">بورتفوليو نماذج تصميم — المواقع دي <b>نماذج</b> مش شغل عملاء، والأسماء والأسعار فيها تجريبية</span>
+  <span class="en">Design portfolio — these are <b>samples</b>, not client work; the names and prices in them are placeholder</span>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark">e</span>electronator</a>
+    <nav>
+      <a href="#work"><span class="ar">النماذج</span><span class="en">Work</span></a>
+      <a href="#packs"><span class="ar">الأسعار</span><span class="en">Prices</span></a>
+      <a href="#how"><span class="ar">طريقة العمل</span><span class="en">Process</span></a>
+      <a href="#faq"><span class="ar">أسئلة</span><span class="en">FAQ</span></a>
+      <a href="#contact"><span class="ar">كلمني</span><span class="en">Contact</span></a>
+    </nav>
+    <button class="lang" id="langBtn" type="button" aria-label="Switch language">
+      <span class="ar">EN</span><span class="en">ع</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <span class="kicker"><span class="ar">تصميم مواقع · عربي وإنجليزي</span><span class="en">Web design · Arabic and English</span></span>
+      <h1>
+        <span class="ar">موقع بيفتح صح، <em>بالعربي والإنجليزي</em>، من أول يوم</span>
+        <span class="en">A site that opens right, <em>in Arabic and English</em>, from day one</span>
+      </h1>
+      <p class="sub">
+        <span class="ar">بصمّم وأبني مواقع للشركات الصغيرة في مصر: كافيهات، عيادات، مطاعم، ومحلات. نسخة عربي من اليمين للشمال، ونسخة إنجليزي، وكل حاجة بتشتغل على الموبايل. أنا بشتغل لوحدي، فالكلام مني مباشرة ومن غير وسطاء.</span>
+        <span class="en">I design and build sites for small businesses: cafes, clinics, restaurants and shops. One Arabic version that reads right to left, one English version, and both working on a phone. I work alone, so you talk to the person doing the work.</span>
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#work"><span class="ar">شوف النماذج</span><span class="en">See the samples</span></a>
+        <a class="btn ghost" href="#packs"><span class="ar">الأسعار والمدد</span><span class="en">Prices and timelines</span></a>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>2</b><span><span class="ar">نماذج أونلاين</span><span class="en">live samples</span></span></div>
+        <div class="fact"><b>2</b><span><span class="ar">لغة في كل موقع</span><span class="en">languages in every site</span></span></div>
+        <div class="fact"><b>3</b><span><span class="ar">أيام لأقصر باقة</span><span class="en">days for the smallest package</span></span></div>
+        <div class="fact"><b>100%</b><span><span class="ar">الملكية ليك</span><span class="en">yours to own</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2><span class="ar">نماذج، كل واحد بيحل حاجة</span><span class="en">Samples, each solving one thing</span></h2>
+          <p><span class="ar">مش صور تصميم. دي مواقع بتشتغل فعلاً: بتتنقل، بتختار، وبتعمل الطلب. الاتنين الأولانيين منشورين وتقدر تفتحهم دلوقتي.</span>
+          <span class="en">Not mockups. These are working sites: you navigate them, choose things, and place an order. The first two are live and you can open them right now.</span></p>
+        </div>
+      </div>
+
+      <div class="cases">
+        <article class="case">
+          <div class="top">
+            <span class="num">01</span>
+            <div>
+              <h3><span class="ar">كافيه</span><span class="en">Cafe</span></h3>
+              <div class="tagline"><span class="ar">قائمة، مواعيد، وزرار واتساب</span><span class="en">Menu, hours, one-tap WhatsApp</span></div>
+            </div>
+          </div>
+          <p class="desc"><span class="ar">الصفحة اللي الكافيه محتاجها فعلاً: القائمة بالأسعار، الفرع والمواعيد، والزرار اللي بيحوّل الزائر لعميل على واتساب.</span>
+          <span class="en">The page a cafe actually needs: the menu with prices, the branch and the hours, and the button that turns a visitor into a WhatsApp message.</span></p>
+          <div class="chips">
+            <span class="chip"><span class="ar">قائمة أسعار</span><span class="en">Price menu</span></span>
+            <span class="chip"><span class="ar">خريطة ومواعيد</span><span class="en">Map and hours</span></span>
+            <span class="chip"><span class="ar">عربي + إنجليزي</span><span class="en">AR + EN</span></span>
+          </div>
+          <div class="foot">
+            <a href="https://electronator-olive-cafe.netlify.app/" target="_blank" rel="noopener"><span class="ar">افتح النموذج ↗</span><span class="en">Open the sample ↗</span></a>
+            <span class="state"><span class="ar">منشور</span><span class="en">live</span></span>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="top">
+            <span class="num">02</span>
+            <div>
+              <h3><span class="ar">عيادة أسنان</span><span class="en">Dental clinic</span></h3>
+              <div class="tagline"><span class="ar">ثقة، خدمات، وحجز ميعاد</span><span class="en">Trust, services, appointment request</span></div>
+            </div>
+          </div>
+          <p class="desc"><span class="ar">مريض بيدور على دكتور بيثق فيه. الصفحة بتعرض الخدمات والأسعار والأطباء والمواعيد المتاحة، وبتحوّل الحجز على واتساب في خطوتين.</span>
+          <span class="en">A patient is looking for a dentist to trust. The page shows services, prices, the doctors and open slots, then sends the booking to WhatsApp in two steps.</span></p>
+          <div class="chips">
+            <span class="chip"><span class="ar">خدمات وأسعار</span><span class="en">Services and prices</span></span>
+            <span class="chip"><span class="ar">مواعيد متاحة</span><span class="en">Open slots</span></span>
+            <span class="chip"><span class="ar">أسئلة شائعة</span><span class="en">FAQ</span></span>
+          </div>
+          <div class="foot">
+            <a href="https://electronator-alnour-clinic.netlify.app/" target="_blank" rel="noopener"><span class="ar">افتح النموذج ↗</span><span class="en">Open the sample ↗</span></a>
+            <span class="state"><span class="ar">منشور</span><span class="en">live</span></span>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="top">
+            <span class="num">03</span>
+            <div>
+              <h3><span class="ar">مطعم بحجز طاولة</span><span class="en">Restaurant with table booking</span></h3>
+              <div class="tagline"><span class="ar">حجز في 3 خطوات من غير مكالمة</span><span class="en">Booking in three steps, no phone call</span></div>
+            </div>
+          </div>
+          <p class="desc"><span class="ar">اختار اليوم وعدد الأفراد والميعاد، والمواعيد المحجوزة بتظهر مقفولة. الزائر بيعرف يتصرف لوحده، والمطعم بياخد حجز جاهز.</span>
+          <span class="en">Pick the day, the party size and the time, and taken slots show as closed. The visitor books alone and the restaurant gets a ready request.</span></p>
+          <div class="chips">
+            <span class="chip"><span class="ar">حجز طاولة</span><span class="en">Table booking</span></span>
+            <span class="chip"><span class="ar">مواعيد مقفولة</span><span class="en">Taken slots</span></span>
+            <span class="chip"><span class="ar">قائمة طعام</span><span class="en">Food menu</span></span>
+          </div>
+          <div class="foot">
+            <span class="state"><span class="ar">جاهز للنشر — <b>مش منشور</b></span><span class="en">ready to publish — <b>not live</b></span></span>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="top">
+            <span class="num">04</span>
+            <div>
+              <h3><span class="ar">متجر إلكتروني صغير</span><span class="en">Small online store</span></h3>
+              <div class="tagline"><span class="ar">سلة بتشتغل، والطلب على واتساب</span><span class="en">A working cart, orders over WhatsApp</span></div>
+            </div>
+          </div>
+          <p class="desc"><span class="ar">كتالوج وفلاتر وسلة بتحسب الإجمالي، والطلب بيطلع على واتساب برسالة مرتبة. مناسب لمحل بيبدأ يبيع أونلاين من غير تعقيد.</span>
+          <span class="en">Catalogue, filters and a cart that adds up, with the order going to WhatsApp as a clean message. For a shop starting to sell online without the complications.</span></p>
+          <div class="chips">
+            <span class="chip"><span class="ar">سلة وإجمالي</span><span class="en">Cart and total</span></span>
+            <span class="chip"><span class="ar">فلاتر</span><span class="en">Filters</span></span>
+            <span class="chip"><span class="ar">طلب واتساب</span><span class="en">WhatsApp order</span></span>
+          </div>
+          <div class="foot">
+            <span class="state"><span class="ar">جاهز للنشر — <b>مش منشور</b></span><span class="en">ready to publish — <b>not live</b></span></span>
+          </div>
+        </article>
+      </div>
+      <p class="note"><span class="ar">النموذجين اللي مش منشورين موجودين وبيشتغلوا، وبينزلوا أونلاين في نص ساعة لما تحتاج تشوفهم.</span>
+      <span class="en">The two unpublished samples exist and work; they go online within the hour whenever you need to see them.</span></p>
+    </div>
+  </section>
+
+  <section class="checks">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2><span class="ar">كل موقع بيطلع بيه</span><span class="en">Every site ships with</span></h2>
+          <p><span class="ar">دي مش إضافات بتتاخد بالفلوس. دي الأساس اللي أي موقع بيسلمه.</span>
+          <span class="en">These are not paid extras. This is what a site leaves with.</span></p>
+        </div>
+      </div>
+      <div class="grid6">
+        <div class="chk"><span class="tick">✓</span><div><b><span class="ar">عربي وإنجليزي</span><span class="en">Arabic and English</span></b><span><span class="ar">نسختين كاملتين، مش ترجمة جوجل</span><span class="en">two real versions, not machine translation</span></span></div></div>
+        <div class="chk"><span class="tick">✓</span><div><b><span class="ar">اتجاه صح</span><span class="en">Right direction</span></b><span><span class="ar">عربي من اليمين، إنجليزي من الشمال</span><span class="en">Arabic flows right to left, English left to right</span></span></div></div>
+        <div class="chk"><span class="tick">✓</span><div><b><span class="ar">الموبايل الأول</span><span class="en">Phone first</span></b><span><span class="ar">متعمل على الموبايل، ومتظبط على الشاشة الكبيرة</span><span class="en">built on a phone, checked on a big screen</span></span></div></div>
+        <div class="chk"><span class="tick">✓</span><div><b><span class="ar">زرار واتساب</span><span class="en">WhatsApp button</span></b><span><span class="ar">الزائر بيوصل ليك في لمسة واحدة</span><span class="en">the visitor reaches you in one tap</span></span></div></div>
+        <div class="chk"><span class="tick">✓</span><div><b><span class="ar">سريع وخفيف</span><span class="en">Fast and light</span></b><span><span class="ar">صفحات ثابتة خفيفة بتفتح بسرعة على النت الضعيف</span><span class="en">light static pages that open fast on a weak connection</span></span></div></div>
+        <div class="chk"><span class="tick">✓</span><div><b><span class="ar">أساسيات جوجل</span><span class="en">Search basics</span></b><span><span class="ar">عنوان ووصف وخريطة للموقع</span><span class="en">titles, descriptions and a sitemap</span></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packs">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2><span class="ar">الأسعار والمدد</span><span class="en">Prices and timelines</span></h2>
+          <p><span class="ar">سعر ثابت من الأول، ومفيش مفاجآت في النص. المدة بتبدأ من اليوم اللي بتوصل فيه الصور والكلام.</span>
+          <span class="en">A fixed price agreed up front, no surprises halfway. The clock starts the day your photos and wording arrive.</span></p>
+        </div>
+      </div>
+      <div class="packs">
+        <div class="pack">
+          <h3><span class="ar">صفحة واحدة</span><span class="en">One page</span></h3>
+          <div class="price">85 <small><span class="ar">دولار</span><span class="en">USD</span></small></div>
+          <div class="meta"><span class="ar">3 لـ 5 أيام · مراجعة واحدة</span><span class="en">3 to 5 days · one revision</span></div>
+          <ul>
+            <li><span class="ar">صفحة واحدة عربي وإنجليزي</span><span class="en">One page, Arabic and English</span></li>
+            <li><span class="ar">قسم رئيسي + خدمات + صور + تواصل</span><span class="en">Hero, services, photos, contact</span></li>
+            <li><span class="ar">زرار واتساب أو فورم</span><span class="en">WhatsApp button or a form</span></li>
+            <li><span class="ar">متوافقة مع الموبايل</span><span class="en">Works on a phone</span></li>
+          </ul>
+          <a class="btn ghost" href="#contact"><span class="ar">اطلب الباقة دي</span><span class="en">Ask about this</span></a>
+        </div>
+        <div class="pack best">
+          <span class="badge"><span class="ar">الأنسب لأغلب الحالات</span><span class="en">fits most businesses</span></span>
+          <h3><span class="ar">موقع أعمال</span><span class="en">Business site</span></h3>
+          <div class="price">260 <small><span class="ar">دولار</span><span class="en">USD</span></small></div>
+          <div class="meta"><span class="ar">7 لـ 10 أيام · مراجعتين</span><span class="en">7 to 10 days · two revisions</span></div>
+          <ul>
+            <li><span class="ar">لحد 5 صفحات بالعربي والإنجليزي</span><span class="en">Up to 5 pages, both languages</span></li>
+            <li><span class="ar">زرار واتساب في كل صفحة</span><span class="en">WhatsApp button on every page</span></li>
+            <li><span class="ar">إعدادات جوجل وخريطة الموقع</span><span class="en">Search setup and sitemap</span></li>
+            <li><span class="ar">ربط الدومين بتاعك</span><span class="en">Your own domain connected</span></li>
+          </ul>
+          <a class="btn primary" href="#contact"><span class="ar">اطلب الباقة دي</span><span class="en">Ask about this</span></a>
+        </div>
+        <div class="pack">
+          <h3><span class="ar">متجر أو حجز</span><span class="en">Store or booking</span></h3>
+          <div class="price">650 <small><span class="ar">دولار</span><span class="en">USD</span></small></div>
+          <div class="meta"><span class="ar">14 يوم · مراجعتين</span><span class="en">14 days · two revisions</span></div>
+          <ul>
+            <li><span class="ar">كتالوج منتجات أو نظام حجز</span><span class="en">Product catalogue or booking</span></li>
+            <li><span class="ar">سلة بتحسب الإجمالي</span><span class="en">A cart that adds up</span></li>
+            <li><span class="ar">الطلب على واتساب أو الدفع بمزودك</span><span class="en">WhatsApp orders or your own payment provider</span></li>
+            <li><span class="ar">تدريب نص ساعة على الإدارة</span><span class="en">Half an hour of training on the admin side</span></li>
+          </ul>
+          <a class="btn ghost" href="#contact"><span class="ar">اطلب الباقة دي</span><span class="en">Ask about this</span></a>
+        </div>
+      </div>
+      <p class="note"><span class="ar">إضافات: صفحة زيادة 40 دولار · نسخة إنجليزي لموقع موجود 60 دولار · مراجعة إضافية 25 دولار · صيانة شهرية من 25 دولار وتتلغي في أي شهر.</span>
+      <span class="en">Add-ons: an extra page 40 USD · an English version for an existing site 60 USD · an extra revision 25 USD · monthly care from 25 USD, cancelled any month.</span></p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2><span class="ar">طريقة العمل</span><span class="en">How it works</span></h2>
+          <p><span class="ar">أربع خطوات، ومفيش حاجة بتتسلم من غير ما توافق عليها.</span>
+          <span class="en">Four steps, and nothing ships without your yes.</span></p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step"><b>01</b><h3><span class="ar">كلام سريع</span><span class="en">A short call</span></h3><p><span class="ar">بتقوللي شغلك ومين عميلك، وأنا بقولك الباقة والمدة والسعر.</span><span class="en">You tell me the business and who it serves; I tell you the package, the timeline and the price.</span></p></div>
+        <div class="step"><b>02</b><h3><span class="ar">المواد</span><span class="en">Materials</span></h3><p><span class="ar">الصور والشعار والكلام. لو مش موجود، بكتبه أنا وأوريك.</span><span class="en">Photos, logo, wording. If you do not have them, I write them and show you first.</span></p></div>
+        <div class="step"><b>03</b><h3><span class="ar">أول نسخة</span><span class="en">First version</span></h3><p><span class="ar">بتشوف الموقع على لينك حقيقي، مش صورة، وبتقول ملاحظاتك.</span><span class="en">You see the site on a real link, not a picture, and you say what to change.</span></p></div>
+        <div class="step"><b>04</b><h3><span class="ar">النشر والتسليم</span><span class="en">Publish and hand over</span></h3><p><span class="ar">بنربط الدومين بتاعك، وبسلّمك كل حاجة على حسابك.</span><span class="en">We connect your domain and everything is handed to your own account.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="apps">
+        <div>
+          <h2><span class="ar">كمان: تطبيقات أندرويد</span><span class="en">Also: Android apps</span></h2>
+          <p><span class="ar">ببني تطبيقات أندرويد صغيرة وبنشرها على جوجل بلاي: تطبيق لعميل، أداة، أو تطبيق بيبعت إشعارات لعملائك. نفس الطريقة: سعر ثابت، وملكية كاملة ليك.</span>
+          <span class="en">I build small Android apps and ship them to Google Play: an app for your customers, a tool, or something that sends them notifications. Same way of working: a fixed price and full ownership for you.</span></p>
+        </div>
+        <ul>
+          <li><span class="ar">تطبيق بسيط بواجهة عربي وإنجليزي</span><span class="en">A simple app with an Arabic and English interface</span></li>
+          <li><span class="ar">نشره على جوجل بلاي بحسابك انت</span><span class="en">Published on Google Play under your own account</span></li>
+          <li><span class="ar">التحديثات بعد النشر اختيارية</span><span class="en">Updates after launch are optional</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head"><div><h2><span class="ar">أسئلة بتتكرر</span><span class="en">Questions that come up</span></h2></div></div>
+      <details>
+        <summary><span class="ar">الموقع والدومين بتاع مين؟</span><span class="en">Who owns the site and the domain?</span></summary>
+        <p><span class="ar">بتوعك انت. الاستضافة والدومين على حسابك، والملفات بتتسلملك. لو قررت تشتغل مع حد تاني بعد كده، مفيش حاجة مربوطة بيا.</span>
+        <span class="en">Yours. Hosting and domain sit on your account and the files are handed to you. If you work with someone else later, nothing is tied to me.</span></p>
+      </details>
+      <details>
+        <summary><span class="ar">بتضمن إن الموقع يطلع الأول في جوجل؟</span><span class="en">Do you guarantee I rank first on Google?</span></summary>
+        <p><span class="ar">لأ، ومحدش يقدر يضمن ده. اللي بعمله إن الأساسيات بتطلع صح: سرعة، عنوان ووصف، خريطة موقع، ونسخة إنجليزي وعربي لمحركات البحث. الترتيب بيعتمد على منافسينك ومحتواك.</span>
+        <span class="en">No, and nobody honestly can. What I do is get the basics right: speed, titles and descriptions, a sitemap, and both languages readable by search engines. Ranking depends on your competition and your content.</span></p>
+      </details>
+      <details>
+        <summary><span class="ar">الدفع إزاي؟</span><span class="en">How is payment handled?</span></summary>
+        <p><span class="ar">50% مقدم و50% عند التسليم، أو كامل قبل البدء لو المبلغ صغير. على منصة فريلانس أو تحويل مباشر، زي ما يريحك.</span>
+        <span class="en">Half up front and half on delivery, or the full amount before starting for a small job. Through a freelance platform or a direct transfer, whichever suits you.</span></p>
+      </details>
+      <details>
+        <summary><span class="ar">بتشتغل على مواقع موجودة؟</span><span class="en">Do you work on existing sites?</span></summary>
+        <p><span class="ar">أيوه: نسخة إنجليزي لموقع عربي، زرار واتساب، إصلاح موبايل، أو تنضيف شكل الصفحة. ببعتلك سعر قبل ما أبدأ.</span>
+        <span class="en">Yes: an English version for an Arabic site, a WhatsApp button, fixing how it looks on a phone, or tidying the page. You get a price before I start.</span></p>
+      </details>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="contact" id="contact">
+      <h2><span class="ar">عندك شغل؟ ابعتلي تفاصيله</span><span class="en">Got a project? Send me the details</span></h2>
+      <p><span class="ar">قوللي نوع الشغل ومحتاج إيه، وأنا برد عليك بالسعر والمدة. لو مش مناسب ليا، هقولك بصراحة.</span>
+      <span class="en">Tell me what the business is and what you need, and I come back with a price and a timeline. If it is not a fit, I will say so.</span></p>
+      <div class="cta">
+        <!-- WhatsApp CTA removed until Mohamed supplies the number: the old href was a placeholder (wa.me/200000000000).
+             To restore: <a class="btn primary" href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a> -->
+        <a class="btn primary" href="mailto:electronator.inst@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D9%88%D9%82%D8%B9"><span class="ar">ابعتلي إيميل</span><span class="en">Email me</span></a>
+        <a class="btn ghost" href="#work"><span class="ar">شوف النماذج تاني</span><span class="en">Look at the samples again</span></a>
+      </div>
+      <p class="mail"><a href="mailto:electronator.inst@gmail.com">electronator.inst@gmail.com</a></p>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-row">
+    <span><span class="ar">© 2026 electronator — المواقع المعروضة نماذج تصميم، مش شغل عملاء.</span><span class="en">© 2026 electronator — the sites shown are design samples, not client work.</span></span>
+    <span><a href="#top"><span class="ar">فوق ↑</span><span class="en">Top ↑</span></a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('langBtn');
+  var TITLES={
+    ar:'electronator — مواقع عربي وإنجليزي للشركات الصغيرة',
+    en:'electronator — bilingual websites for small businesses'
+  };
+  function apply(lang){
+    root.setAttribute('data-lang',lang);
+    root.setAttribute('lang',lang);
+    root.setAttribute('dir',lang==='ar'?'rtl':'ltr');
+    document.title=TITLES[lang]||TITLES.ar;
+    try{localStorage.setItem('el-lang',lang);}catch(e){}
+  }
+  var saved='ar'; try{saved=localStorage.getItem('el-lang')||'ar';}catch(e){}
+  btn.addEventListener('click',function(){ apply(root.getAttribute('data-lang')==='ar'?'en':'ar'); });
+  apply(saved);
+})();
+</script>
+</body>
+</html>
